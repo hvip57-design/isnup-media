@@ -1,0 +1,48 @@
+<style>
+#isn-pay{padding:30px 10px 0;max-width:1400px;margin:0 auto}
+#isn-pay .ip-a{position:relative;display:block;aspect-ratio:1879/452;color:#1E2433;text-decoration:none}
+#isn-pay .ip-s{position:absolute;inset:0;opacity:0;animation:ipSwap 10s linear infinite}
+#isn-pay .ip-s.ip-1{opacity:1}
+#isn-pay .ip-s.ip-2{animation-delay:5s}
+#isn-pay .ip-head{position:absolute;right:47%;top:4%;text-align:right;z-index:2;animation:ipIn 10s cubic-bezier(.2,.8,.2,1) infinite;animation-delay:inherit}
+#isn-pay .ip-2 .ip-head{animation-delay:5s}
+#isn-pay .ip-glow{position:absolute;right:9%;bottom:8%;width:30%;height:90%;border-radius:50%}
+#isn-pay .ip-bar{position:absolute;left:0;right:0;bottom:0;height:44%;border-radius:18px;overflow:hidden;display:flex;align-items:center;justify-content:flex-end;padding-left:6%}
+#isn-pay .ip-shine{position:absolute;top:0;bottom:0;width:30%;left:-35%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);animation:ipShine 5s ease-in-out infinite}
+#isn-pay .ip-bt{position:relative;display:flex;align-items:center;gap:14px;direction:rtl;font-size:30px;font-weight:800;color:#111}
+#isn-pay .ip-bw{direction:ltr;font-family:system-ui,sans-serif;font-weight:900;font-size:40px;letter-spacing:-.5px}
+#isn-pay .ip-h1{font-size:38px;font-weight:800;line-height:1.25}
+#isn-pay .ip-h2{font-size:58px;font-weight:900;line-height:1.15}
+#isn-pay .ip-man{position:absolute;right:11%;bottom:0;height:100%;width:auto;animation:ipBob 6s ease-in-out infinite}
+@keyframes ipSwap{0%{opacity:0}5%{opacity:1}47%{opacity:1}52%{opacity:0}100%{opacity:0}}
+@keyframes ipIn{0%{opacity:0;transform:translateX(-40px)}8%{opacity:1;transform:none}100%{opacity:1}}
+@keyframes ipShine{0%,40%{left:-35%}70%,100%{left:110%}}
+@keyframes ipBob{0%,100%{translate:0 0}50%{translate:0 -14px}}
+@media (max-width:1100px){#isn-pay .ip-bt{font-size:20px}#isn-pay .ip-bw{font-size:28px}#isn-pay .ip-h1{font-size:26px}#isn-pay .ip-h2{font-size:40px}}
+@media (max-width:767px){
+#isn-pay .ip-a{aspect-ratio:390/230}
+#isn-pay .ip-glow{right:auto;left:0}
+#isn-pay .ip-bar{height:36%;border-radius:12px;justify-content:flex-start;padding:0 5% 0 40%;box-sizing:border-box}
+#isn-pay .ip-bt{font-size:13px;gap:5px;flex-wrap:wrap;line-height:1.4}
+#isn-pay .ip-bw{font-size:18px}
+#isn-pay .ip-head{right:5%;left:40%;top:8%}
+#isn-pay .ip-h1{font-size:17px}
+#isn-pay .ip-h2{font-size:25px}
+#isn-pay .ip-man{right:auto;left:0;height:96%;max-width:40%;object-fit:contain;object-position:bottom left}
+}
+@media (prefers-reduced-motion:reduce){#isn-pay *{animation:none!important}#isn-pay .ip-2{display:none}}
+</style>
+<a class="ip-a" href="https://isnupksa.com/كل-المنتجات/c1023813828" aria-label="قسّم فاتورتك مع tabby و tamara">
+<div class="ip-s ip-1">
+<span class="ip-glow" style="background:radial-gradient(circle,rgba(232,51,109,.28),transparent 65%)"></span>
+<div class="ip-bar" style="background:#3EEDBF"><span class="ip-shine"></span><span class="ip-bt">قسّمها على 4 دفعات مع<span class="ip-bw">tabby</span></span></div>
+<div class="ip-head"><div class="ip-h1" style="color:#12A57C">اطلب الحين</div><div class="ip-h2" style="color:#E8336D">وادفع بعدين</div></div>
+<img class="ip-man" src="https://cdn.jsdelivr.net/gh/hvip57-design/isnup-media@main/pay-man.webp" alt="شاب سعودي ماسك جواله">
+</div>
+<div class="ip-s ip-2">
+<span class="ip-glow" style="background:radial-gradient(circle,rgba(156,140,242,.35),transparent 65%)"></span>
+<div class="ip-bar" style="background:linear-gradient(90deg,#F6B08A,#EE9DB5 38%,#C39CEB 70%,#9F8DF1)"><span class="ip-shine"></span><span class="ip-bt">اختار<span class="ip-bw">tamara</span><span>عند الدفع</span></span></div>
+<div class="ip-head"><div class="ip-h1" style="color:#8C7CE8">قسّم فاتورتك</div><div class="ip-h2" style="background:linear-gradient(90deg,#F09A6E,#D98AB0);-webkit-background-clip:text;background-clip:text;color:transparent">على 3 دفعات</div></div>
+<img class="ip-man" src="https://cdn.jsdelivr.net/gh/hvip57-design/isnup-media@main/pay-man.webp" alt="شاب سعودي ماسك جواله">
+</div>
+</a>
